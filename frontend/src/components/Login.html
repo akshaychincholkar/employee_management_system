@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Employee Management System</title>
+  <style>
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #2563eb 0%, #10b981 100%);
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+    .login-card {
+      background: rgba(255,255,255,0.95);
+      border-radius: 1.5rem;
+      box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+      padding: 2.5rem 2rem 1.5rem 2rem;
+      max-width: 350px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+    }
+    .login-title {
+      font-size: 1.3rem;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 0.5rem;
+      color: #222;
+    }
+    .section-heading {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 0.2rem;
+      color: #222;
+      text-align: left;
+    }
+    .section-subtext {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 0.7rem;
+      text-align: left;
+    }
+    .input-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+    }
+    .input {
+      padding: 0.7rem 1rem;
+      border-radius: 0.7rem;
+      border: 1px solid #d1d5db;
+      font-size: 1rem;
+      outline: none;
+      transition: border 0.2s;
+    }
+    .input:focus {
+      border: 1.5px solid #2563eb;
+    }
+    .options {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.95rem;
+      margin-bottom: 0.5rem;
+    }
+    .remember {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .forgot {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 500;
+      transition: text-decoration 0.2s;
+    }
+    .forgot:hover {
+      text-decoration: underline;
+    }
+    .login-btn {
+      width: 100%;
+      background: #111;
+      color: #fff;
+      font-size: 1.1rem;
+      font-weight: 600;
+      border: none;
+      border-radius: 0.7rem;
+      padding: 0.8rem 0;
+      margin-top: 0.2rem;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .login-btn:hover {
+      background: #222;
+      transform: translateY(-2px) scale(1.02);
+    }
+    .footer {
+      text-align: center;
+      font-size: 0.98rem;
+      margin-top: 1.2rem;
+      color: #444;
+    }
+    .footer a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 600;
+      margin-left: 0.2rem;
+      transition: text-decoration 0.2s;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 500px) {
+      .login-card {
+        padding: 1.5rem 0.7rem 1rem 0.7rem;
+        max-width: 98vw;
+      }
+    }
+  </style>
+</head>
+<body>
+  <form class="login-card">
+    <div class="login-title">Employee Management System</div>
+    <div class="section-heading">Sign in</div>
+    <div class="section-subtext">Sign in with your username and password</div>
+    <div class="input-group">
+      <input class="input" type="text" placeholder="Username" required />
+      <input class="input" type="password" placeholder="Password" required />
+    </div>
+    <div class="options">
+      <label class="remember">
+        <input type="checkbox" /> Remember me
+      </label>
+      <a href="#" class="forgot">Forgot Password?</a>
+    </div>
+    <button class="login-btn" type="submit">Login</button>
+    <div class="footer">
+      Not a member?
+      <a href="#">Register here!</a>
+    </div>
+  </form>
+</body>
+</html>
